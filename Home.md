@@ -1,1 +1,1 @@
-Moved to [http://github.com/bradsk88/peertube-recommendations/issues]
+Moved to [issues](http://github.com/bradsk88/peertube-recommendations/issues)
